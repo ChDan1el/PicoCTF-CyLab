@@ -1,6 +1,8 @@
 ## Enunciado:
 #### My dog-sitter's brother made this website but I can't get in; can you help?
 
+##### [link do desafio](https://learn.cylabacademy.org/library/200?page=5&category=1)
+
 ## Contextualização
 Este desafio aborda a exposição de informações sensíveis no lado do cliente (client-side) de uma aplicação web.
 
