@@ -2,7 +2,7 @@
 
 This challenge focuses on web exploration, specifically analyzing [browser cookies](https://www.kaspersky.com.br/resource-center/definitions/cookies)
 
-##### [Challenge link](https://play.picoctf.org/practice/challenge/469)
+##### [Challenge link](https://learn.cylabacademy.org/library/469?page=1&category=1&search=coo)
 
 ## Step by Step
 
@@ -17,17 +17,17 @@ However, this message provides a hint: **check the cookies**
 
 After seeing the hint, I analyzed the browser cookies and I found a cookie encoded in Base64
 
-<img width="1751" height="450" alt="image" src="https://github.com/user-attachments/assets/69a7a5f9-410a-404c-90ad-7b8d0ad352eb" />
+<img width="1695" height="518" alt="{17B45A60-4B35-4A4C-AF28-24F85A6AE327}" src="https://github.com/user-attachments/assets/200ff050-676b-4fa6-a3fe-8856fb22c609" />
 
-**COOKIE:** `cGljb0NURntjMDBrMWVfbTBuc3Rlcl9sMHZlc19jMDBraWVzX0IzQUQ5NEMyfQ==`
+**COOKIE:** `YWNhZGVteXtjMDBrMWVfbTBuc3Rlcl9sMHZlc19jMDBraWVzXzM0RUYyQ0U4fQ%3D%3D`
 
 I used [CyberChef](https://gchq.github.io/CyberChef/) to decode the value and retrieve the *flag*
 
-<img width="1217" height="510" alt="image" src="https://github.com/user-attachments/assets/fb747746-4b46-4941-9d14-221411510db0" />
+<img width="1262" height="559" alt="{6F13899B-C1DC-430C-B4A2-D52969753F2D}" src="https://github.com/user-attachments/assets/4c5e5ba3-6981-40be-8dec-38fda347991a" />
 
-## FLAG: picoCTF{c00k1e_m0nster_l0ves_c00kies_B3AD94C2}
+## FLAG: academy{c00k1e_m0nster_l0ves_c00kies_34EF2CE8}
 
-### Conclusão:
+### Conclusion:
 
 This challenge is easy but at the same time excenllent for learning, as it teaches us how 
 cookies works. It also helps develop logical thinking when dealing with stored data and 
